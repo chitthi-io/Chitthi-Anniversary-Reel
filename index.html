@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Forever &amp; Always 💞</title>
+<meta name="theme-color" content="#FAF8F5" />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%92%9E%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#FAF8F5;--card:#FFF;--ink:#23272F;--soft:#5A6070;--rose:#C87A7D;--rose-deep:#A85F62;
+  --tint:#F4E6E4;--amber:#F59E0B;--sage:#3B7A57;--line:rgba(35,39,47,.09);
+  --sh:0 10px 30px rgba(0,0,0,.05);--sh-lift:0 20px 46px rgba(0,0,0,.09);
+  --f-d:"Playfair Display",Georgia,serif;--f-b:"Plus Jakarta Sans",system-ui,sans-serif;--f-h:"Caveat",cursive;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{min-height:100dvh;background:var(--paper);color:var(--ink);font-family:var(--f-b);line-height:1.7;
+  -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(35,39,47,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(35,39,47,.022) 1px,transparent 1px);background-size:34px 34px}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(58% 42% at 12% 8%,rgba(200,122,125,.10),transparent 70%),radial-gradient(52% 38% at 88% 92%,rgba(245,158,11,.09),transparent 70%)}
+h1,h2,h3{font-family:var(--f-d);font-weight:500;line-height:1.18;letter-spacing:-.012em}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--rose);outline-offset:4px;border-radius:10px}
+.wrap{position:relative;z-index:1;width:100%;max-width:720px;margin-inline:auto;padding-inline:20px}
+.eyebrow{display:block;text-align:center;font-size:.67rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
+
+/* gate */
+#gate{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:var(--paper);text-align:center;padding:24px;
+  transition:opacity .8s var(--ease),visibility .8s}
+#gate.gone{opacity:0;visibility:hidden}
+#gate h1{font-size:clamp(1.8rem,6.4vw,2.7rem);font-style:italic;max-width:15ch;margin-inline:auto}
+.rings{width:120px;height:120px;margin:0 auto 22px;position:relative;display:grid;place-items:center}
+.rings span{position:absolute;border:2px solid rgba(200,122,125,.5);border-radius:50%}
+.rings span:nth-child(1){width:64px;height:64px;left:16px;animation:sway 4s ease-in-out infinite}
+.rings span:nth-child(2){width:64px;height:64px;right:16px;animation:sway 4s ease-in-out infinite reverse}
+@keyframes sway{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}}
+#gate button{margin-top:26px;background:var(--rose);color:#fff;padding:15px 32px;border-radius:999px;font:700 1rem var(--f-b);
+  box-shadow:0 12px 28px -10px rgba(200,122,125,.7);min-height:48px;transition:transform .3s var(--ease)}
+#gate button:hover{transform:translateY(-3px)}
+#gate .hint{margin-top:14px;font-size:.78rem;color:var(--soft)}
+
+/* hero counter */
+.hero{padding:70px 0 30px;text-align:center}
+.hero h1{font-size:clamp(1.9rem,6vw,3rem);font-style:italic}
+.hero .since{color:var(--soft);font-size:.95rem;margin-top:12px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:30px 0 6px}
+.cell{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:18px 6px 13px;text-align:center;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.cell:hover{transform:translateY(-4px);box-shadow:var(--sh-lift)}
+.cell b{display:block;font-family:var(--f-d);font-size:clamp(1.4rem,6.6vw,2.2rem);line-height:1;font-variant-numeric:tabular-nums}
+.cell span{display:block;margin-top:8px;font-size:.58rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.cell.tick b{animation:beat .5s var(--ease)}
+@keyframes beat{0%{transform:scale(1)}42%{transform:scale(1.1);color:var(--rose)}100%{transform:scale(1)}}
+
+/* sticky chapter nav */
+.chapnav{position:sticky;top:0;z-index:40;margin-top:34px;padding:10px 0;
+  background:rgba(250,248,245,.82);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);
+  border-bottom:1px solid transparent;transition:border-color .3s}
+.chapnav.stuck{border-bottom-color:var(--line)}
+.chapnav ul{display:flex;gap:8px;justify-content:center;list-style:none;flex-wrap:wrap}
+.chapnav a{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:999px;font-size:.79rem;font-weight:700;
+  color:var(--soft);text-decoration:none;border:1px solid var(--line);background:var(--card);transition:all .3s var(--ease)}
+.chapnav a.on,.chapnav a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* timeline */
+.timeline{position:relative;margin:52px 0 0;padding:6px 0}
+.timeline::before{content:"";position:absolute;left:22px;top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,transparent,rgba(200,122,125,.55) 8%,rgba(200,122,125,.55) 92%,transparent)}
+@media(min-width:720px){.timeline::before{left:50%;transform:translateX(-1px)}}
+.mile{position:relative;padding:0 0 42px 58px;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.mile.in{opacity:1;transform:none}
+@media(min-width:720px){
+  .mile{width:50%;padding-left:0;padding-right:44px}
+  .mile:nth-child(even){margin-left:50%;padding-right:0;padding-left:44px}
+}
+.dot{position:absolute;left:14px;top:8px;width:18px;height:18px;border-radius:50%;background:var(--rose);
+  box-shadow:0 0 0 5px rgba(200,122,125,.16),0 0 18px rgba(200,122,125,.55)}
+@media(min-width:720px){
+  .mile .dot{left:auto;right:-9px}
+  .mile:nth-child(even) .dot{left:-9px;right:auto}
+}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);padding:22px 20px;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.mcard:hover{transform:translateY(-4px);box-shadow:var(--sh-lift)}
+.mcard .when{font-size:.62rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--rose)}
+.mcard h3{font-size:1.25rem;margin-top:7px;font-style:italic}
+.mcard p{color:var(--soft);font-size:.92rem;margin-top:9px}
+.mcard img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:13px;margin-top:14px;background:var(--tint)}
+
+/* promises */
+.promises{display:grid;gap:14px;margin-top:26px}
+@media(min-width:720px){.promises{grid-template-columns:repeat(3,1fr)}}
+.promise{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:22px 18px;text-align:center;
+  min-height:48px;transition:all .4s var(--ease)}
+.promise .tickw{width:44px;height:44px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;
+  border:2px solid rgba(200,122,125,.4);color:var(--rose);font-size:1.1rem;transition:all .45s var(--ease)}
+.promise h3{font-size:1.05rem;font-family:var(--f-b);font-weight:700}
+.promise p{font-size:.85rem;color:var(--soft);margin-top:7px}
+.promise.done{border-color:rgba(59,122,87,.5);box-shadow:0 0 0 1px rgba(59,122,87,.16),0 16px 34px -18px rgba(59,122,87,.5)}
+.promise.done .tickw{background:var(--sage);border-color:var(--sage);color:#fff;transform:scale(1.06);
+  box-shadow:0 0 20px rgba(59,122,87,.5)}
+.promise .state{display:block;margin-top:12px;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.promise.done .state{color:var(--sage)}
+
+/* letter + footer */
+.letter{background:linear-gradient(165deg,#FFFDF8,#FCF6EF);border:1px solid var(--line);border-radius:26px;
+  box-shadow:var(--sh);padding:34px 26px 30px;position:relative;margin-top:28px}
+.letter::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:2px;background:linear-gradient(var(--rose),transparent);opacity:.35}
+.letter p{font-family:var(--f-h);font-size:1.36rem;line-height:1.66;white-space:pre-line;color:#2E323B}
+.seal{width:48px;height:48px;margin:22px auto 0;display:grid;place-items:center;border-radius:50%;background:var(--tint);border:1px solid rgba(200,122,125,.35);font-size:1.15rem}
+.sec{margin:64px 0 0}
+.sec h2{text-align:center;font-size:clamp(1.4rem,4.4vw,2rem);font-style:italic}
+.foot{text-align:center;margin:64px 0 46px}
+.rule{position:relative;height:1px;margin:0 auto 18px;max-width:260px;background:linear-gradient(90deg,transparent,rgba(35,39,47,.16),transparent)}
+.rule span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--paper);padding:0 .6rem;color:var(--rose);font-size:.78rem}
+.foot small{display:block;color:var(--soft);font-size:.79rem}
+.cta{display:inline-flex;align-items:center;gap:.5rem;margin-top:13px;padding:.7rem 1.3rem;border-radius:999px;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--sh);font-size:.81rem;font-weight:700;color:var(--ink);text-decoration:none;min-height:44px;
+  transition:transform .34s var(--ease),box-shadow .34s,border-color .3s}
+.cta:hover{transform:translateY(-3px);box-shadow:var(--sh-lift);border-color:rgba(200,122,125,.45)}
+/* music */
+.music{position:fixed;top:14px;right:14px;z-index:60;display:none;align-items:center;gap:10px;padding:8px 14px 8px 12px;border-radius:999px;
+  background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);
+  border:1px solid var(--line);box-shadow:var(--sh);max-width:min(70vw,240px)}
+.music.on{display:flex}
+.wave{display:flex;align-items:center;gap:2.5px;height:16px;flex:none}
+.wave i{width:2.5px;border-radius:2px;background:var(--rose);height:5px;animation:eq .95s ease-in-out infinite}
+.wave i:nth-child(2){animation-delay:.14s}.wave i:nth-child(3){animation-delay:.28s}.wave i:nth-child(4){animation-delay:.42s}
+.music.paused .wave i{animation-play-state:paused;height:4px;opacity:.45}
+@keyframes eq{0%,100%{height:4px}50%{height:15px}}
+.m-meta{min-width:0;line-height:1.2}
+.m-meta b{display:block;font-size:.73rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-meta span{display:block;font-size:.63rem;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-btn{flex:none;width:44px;height:44px;border-radius:50%;background:var(--tint);color:var(--rose-deep);display:grid;place-items:center;font-size:.7rem}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}html{scroll-behavior:auto}.mile{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <div>
+    <div class="rings" aria-hidden="true"><span></span><span></span></div>
+    <span class="eyebrow" id="gEyebrow">Our anniversary</span>
+    <h1 id="gTitle">Forever &amp; always, still counting.</h1>
+    <button id="openBtn">💞 Open our reel</button>
+    <p class="hint">Sound on for the full experience 🎧</p>
+  </div>
+</div>
+
+<div class="music" id="music">
+  <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="m-meta"><b id="mTitle">—</b><span id="mArtist">—</span></div>
+  <button class="m-btn" id="mToggle" aria-label="Play or pause music">❚❚</button>
+</div>
+<audio id="audio" loop preload="none"></audio>
+
+<main>
+  <section class="hero wrap">
+    <span class="eyebrow">Together since</span>
+    <h1 id="heroTitle">Forever &amp; Always</h1>
+    <p class="since" id="sinceLine"></p>
+    <div class="count">
+      <div class="cell"><b id="cd">0</b><span>Days</span></div>
+      <div class="cell"><b id="ch">0</b><span>Hours</span></div>
+      <div class="cell"><b id="cm">0</b><span>Minutes</span></div>
+      <div class="cell"><b id="cs">0</b><span>Seconds</span></div>
+    </div>
+  </section>
+
+  <nav class="chapnav" id="chapnav"><ul id="chapList"></ul></nav>
+
+  <div class="wrap">
+    <div class="timeline" id="timeline"></div>
+
+    <section class="sec" id="promises-sec">
+      <span class="eyebrow">The Promise Vault</span>
+      <h2>Things we're signing off on.</h2>
+      <div class="promises" id="promises"></div>
+    </section>
+
+    <section class="sec">
+      <span class="eyebrow" id="letterEyebrow">A letter</span>
+      <h2>Words for the years ahead.</h2>
+      <div class="letter"><p id="letterText"></p><div class="seal">💌</div></div>
+    </section>
+
+    <footer class="foot">
+      <div class="rule"><span>♥</span></div>
+      <small>Coded with love · <b>Chitthi.io</b></small><br>
+      <a class="cta" href="https://chitthi-io.netlify.app" target="_blank" rel="noopener">🎁 Create one for your person ➔</a>
+    </footer>
+  </div>
+</main>
+
+<script>
+/* ==========================================================================
+   CLIENT_CONFIG
+   ========================================================================== */
+const CLIENT_CONFIG = {
+  recipientName:"Meera", senderName:"Arjun",
+  title:"Forever & Always",
+  anniversaryDate:"2019-11-23T19:30:00",   // counts UP from here
+
+  song:{ title:"Nocturne Op. 9 No. 2", artist:"Frédéric Chopin",
+    audioUrl:"song.mp3",
+    fallbackUrl:"https://ia800404.us.archive.org/26/items/musopen-chopin/Nocturne%20Op.%209%20no.%202%20in%20E%20flat%20major.mp3",
+    volume:0.45 },
+
+  chapters:[
+    { id:"ch1", nav:"Ch 1 · How We Met", when:"November 2019", title:"A wedding neither of us wanted to attend",
+      text:"You were at the dessert table. I pretended to want gulab jamun. I did not want gulab jamun.",
+      img:"photos/02-chai.jpg" },
+    { id:"ch2", nav:"Ch 2 · First Trip", when:"December 2021", title:"Goa, on eleven hours' notice",
+      text:"We booked it at midnight and left at nine. Sunburnt, broke, and completely certain.",
+      img:"photos/03-goa.jpg" },
+    { id:"ch3", nav:"Ch 3 · The Distance", when:"March 2023", title:"Two cities, one phone bill",
+      text:"Airports became normal. Somehow we got closer, not further.",
+      img:"photos/01-airport.jpg" },
+    { id:"ch4", nav:"Ch 4 · Today", when:"Right now", title:"Still choosing this",
+      text:"Same person. Same laugh. A lot more history.",
+      img:"photos/04-goodbye.jpg" }
+  ],
+
+  promises:[
+    { icon:"☕", title:"The 2 a.m. rule", desc:"You can always call. No matter the hour, no matter the reason." },
+    { icon:"🌍", title:"One new place a year", desc:"Somewhere neither of us has been. Budget optional." },
+    { icon:"🤍", title:"No silent fights", desc:"We say the hard thing out loud, on the same day." }
+  ],
+
+  letterContent:`Meera,
+
+Six years ago I met you at a wedding I almost skipped. I have thought about that coincidence more than any other fact of my life.
+
+Thank you for the ordinary days — the groceries, the bad TV, the long drives with no destination. Those are the ones I would replay.
+
+Here's to every year after this one.
+
+Always,
+Arjun`
+};
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const C=CLIENT_CONFIG, buzz=p=>{if(navigator.vibrate){try{navigator.vibrate(p)}catch(e){}}};
+
+document.title=`Forever & Always — ${C.recipientName} 💞`;
+$("#gTitle").textContent=`${C.title}, still counting.`;
+$("#heroTitle").textContent=C.title;
+$("#letterText").textContent=C.letterContent;
+$("#letterEyebrow").textContent=`A letter for ${C.recipientName}`;
+$("#mTitle").textContent=C.song.title; $("#mArtist").textContent=C.song.artist;
+
+/* ---- live counter ---- */
+const start=new Date(C.anniversaryDate).getTime();
+const cell={d:$("#cd"),h:$("#ch"),m:$("#cm"),s:$("#cs")};
+let last=-1;
+(function(){
+  const d=new Date(C.anniversaryDate);
+  if(!isNaN(d)) $("#sinceLine").textContent="Since "+d.toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"});
+})();
+function tick(){
+  if(isNaN(start)) return;
+  const diff=Math.max(0,Date.now()-start);
+  cell.d.textContent=Math.floor(diff/864e5).toLocaleString("en-IN");
+  cell.h.textContent=Math.floor(diff/36e5)%24;
+  cell.m.textContent=Math.floor(diff/6e4)%60;
+  const s=Math.floor(diff/1e3)%60; cell.s.textContent=s;
+  if(s!==last){const b=cell.s.parentElement;b.classList.remove("tick");void b.offsetWidth;b.classList.add("tick");last=s;}
+}
+tick(); setInterval(tick,1000);
+
+/* ---- chapters + timeline ---- */
+$("#chapList").innerHTML=C.chapters.map(c=>`<li><a href="#${c.id}" data-ch="${c.id}">${c.nav}</a></li>`).join("");
+$("#timeline").innerHTML=C.chapters.map(c=>`
+  <article class="mile" id="${c.id}">
+    <span class="dot" aria-hidden="true"></span>
+    <div class="mcard">
+      <div class="when">${c.when}</div>
+      <h3>${c.title}</h3>
+      <p>${c.text}</p>
+      ${c.img?`<img src="${c.img}" alt="${c.title}" loading="lazy" onerror="this.remove()">`:""}
+    </div>
+  </article>`).join("");
+
+/* reveal + active chapter */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");}}),
+  {threshold:.15,rootMargin:"0px 0px -8% 0px"});
+$$(".mile").forEach(m=>io.observe(m));
+const spy=new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){
+    $$(".chapnav a").forEach(a=>a.classList.toggle("on",a.dataset.ch===e.target.id)); }});
+},{rootMargin:"-45% 0px -45% 0px"});
+$$(".mile").forEach(m=>spy.observe(m));
+addEventListener("scroll",()=>$("#chapnav").classList.toggle("stuck",scrollY>260),{passive:true});
+
+/* ---- promise vault ---- */
+$("#promises").innerHTML=C.promises.map((p,i)=>`
+  <button class="promise" data-p="${i}">
+    <span class="tickw">${p.icon}</span>
+    <h3>${p.title}</h3>
+    <p>${p.desc}</p>
+    <span class="state">Tap to sign</span>
+  </button>`).join("");
+$("#promises").addEventListener("click",e=>{
+  const b=e.target.closest(".promise"); if(!b) return;
+  const on=b.classList.toggle("done");
+  b.querySelector(".tickw").textContent = on ? "✓" : C.promises[+b.dataset.p].icon;
+  b.querySelector(".state").textContent = on ? "Signed ✓" : "Tap to sign";
+  buzz(on?[30,40,30]:14);
+});
+
+/* ---- audio ---- */
+const audio=$("#audio"); let fb=false;
+audio.addEventListener("error",()=>{if(!fb&&C.song.fallbackUrl){fb=true;audio.src=C.song.fallbackUrl;audio.play().catch(()=>{});
+  $("#mArtist").textContent=C.song.artist+" · streaming";}});
+function fade(t,ms){const f=audio.volume,t0=performance.now();
+  (function s(n){const k=Math.min(1,(n-t0)/ms);audio.volume=Math.max(0,Math.min(1,f+(t-f)*k));if(k<1)requestAnimationFrame(s)})(t0);}
+$("#openBtn").addEventListener("click",()=>{
+  buzz(18);
+  audio.src=C.song.audioUrl||C.song.fallbackUrl; audio.volume=0;
+  audio.play().then(()=>{fade(C.song.volume??.45,1200);$("#music").classList.add("on");$("#music").classList.remove("paused");$("#mToggle").textContent="❚❚";})
+              .catch(()=>{$("#music").classList.add("on","paused");$("#mToggle").textContent="▶";});
+  $("#gate").classList.add("gone");
+});
+$("#mToggle").addEventListener("click",()=>{
+  if(audio.paused){audio.play().catch(()=>{});$("#music").classList.remove("paused");$("#mToggle").textContent="❚❚";}
+  else{audio.pause();$("#music").classList.add("paused");$("#mToggle").textContent="▶";}
+});
+</script>
+</body>
+</html>
